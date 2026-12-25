@@ -1,6 +1,6 @@
-﻿# DT102 - ĐÁNH GIÁ QUYỀN RIÊNG TƯ TRONG LÀM VIỆC TỪ XA
+﻿DT102 - ĐÁNH GIÁ QUYỀN RIÊNG TƯ TRONG LÀM VIỆC TỪ XA
 
-## 1. Giới thiệu
+1. Giới thiệu
 
 Đề tài nghiên cứu các nguy cơ ảnh hưởng đến quyền riêng tư khi làm việc từ xa, thông qua ba tình huống:
 
@@ -10,7 +10,7 @@
 
 Dự án kết hợp Data Flow Diagram (DFD), phương pháp mô hình hóa đe dọa LINDDUN và danh mục kiểm soát NIST OSCAL để nhận diện, phân loại và đánh giá các nguy cơ quyền riêng tư.
 
-## 2. Bài báo khoa học tham khảo
+2. Bài báo khoa học tham khảo
 
 Alashwali, E., Peca, J., Lanyon, M., & Cranor, L. F. (2025).
 
@@ -24,7 +24,7 @@ Dự án tái tính một số thống kê tổng hợp từ bài báo và xây 
 
 Bài báo là nghiên cứu khảo sát người lao động, không phải thuật toán chấm điểm rủi ro. Vì vậy, các tỷ lệ khảo sát không được xem là kết quả đo hiệu quả của mô hình đề xuất.
 
-## 3. Nguồn dữ liệu
+3. Nguồn dữ liệu
 
 - Bài báo khoa học về quyền riêng tư khi làm việc tại nhà.
 - NIST OSCAL Content: https://github.com/usnistgov/oscal-content
@@ -34,7 +34,7 @@ Bài báo là nghiên cứu khảo sát người lao động, không phải thu�
 
 Các dữ liệu tình huống và điểm rủi ro là dữ liệu mô hình hóa phục vụ nghiên cứu, không phải số liệu quan sát từ hệ thống doanh nghiệp thực tế.
 
-## 4. Cấu trúc dự án
+4. Cấu trúc dự án
 
 - data/: Dữ liệu đầu vào và bảng ánh xạ.
 - src/: Mã nguồn Python.
@@ -43,7 +43,7 @@ Các dữ liệu tình huống và điểm rủi ro là dữ liệu mô hình h�
 - oscal-content-main/: Nội dung OSCAL tham khảo.
 - requirements.txt: Danh sách thư viện Python.
 
-## 5. Môi trường
+5. Môi trường
 
 Môi trường đã sử dụng để kiểm thử:
 
@@ -54,11 +54,11 @@ Môi trường đã sử dụng để kiểm thử:
 
 Dự án sử dụng Python và các file CSV/JSON.
 
-## 6. Cài đặt
+6. Cài đặt
 
 Mở Terminal tại thư mục gốc dự án.
 
-Tạo môi trường ảo nếu chưa có:
+Tạo môi trường ảo:
 
     python -m venv .venv
 
@@ -70,9 +70,7 @@ Cài đặt thư viện:
 
     python -m pip install -r requirements.txt
 
-Lưu ý: Việc cài đặt thành công phụ thuộc vào môi trường và chính sách bảo mật của máy.
-
-## 7. Chạy demo
+7. Chạy demo
 
 Chạy chương trình demo tổng hợp:
 
@@ -80,7 +78,7 @@ Chạy chương trình demo tổng hợp:
 
 Chương trình hiển thị thống kê bài báo, số lượng đe dọa, kết quả đánh giá rủi ro, phân tích độ nhạy, kiểm tra lặp lại và Evidence-Gated Risk.
 
-## 8. Chạy kiểm thử
+8. Chạy kiểm thử
 
 Kiểm tra tính nhất quán của các kết quả:
 
@@ -102,9 +100,7 @@ Kiểm tra tính toàn vẹn của các file thử nghiệm:
 
     python .\src\52_validate_experiment_manifest.py
 
-Các lệnh trên kiểm tra những file kết quả đã có. Chúng không thay thế toàn bộ quy trình tạo dữ liệu từ đầu.
-
-## 9. Tái tạo kết quả rủi ro và thử nghiệm
+9. Tái tạo kết quả rủi ro và thử nghiệm
 
 Tính lại kết quả rủi ro giả định:
 
@@ -118,9 +114,7 @@ Kiểm tra tính lặp lại trên cùng môi trường:
 
     python .\src\29_check_reproducibility.py
 
-Lưu ý: Các lệnh tái tạo sẽ ghi lại các file kết quả tương ứng. Nên sao lưu trước khi chạy.
-
-## 10. Kết quả hiện tại
+10. Kết quả hiện tại
 
 - 12 luồng dữ liệu DFD.
 - 25 giả thuyết đe dọa LINDDUN.
@@ -136,14 +130,14 @@ Lưu ý: Các lệnh tái tạo sẽ ghi lại các file kết quả tương ứ
 Tổng điểm rủi ro:
 
 | Phương án | Tổng điểm |
-| --- | ---: |
+
 | Baseline | 310 |
 | Conservative | 310 |
 | Moderate - giả định | 223 |
 | Optimistic - giả định | 136 |
 | Evidence-Gated hiện tại | 310 |
 
-## 11. Giới hạn nghiên cứu
+11. Giới hạn nghiên cứu
 
 - Điểm rủi ro được tính theo thang Likelihood x Impact do mô hình đặt ra.
 - Các mức giảm rủi ro trong ba kịch bản là giả định để phân tích độ nhạy.
@@ -153,7 +147,7 @@ Tổng điểm rủi ro:
 - Kiểm tra Repeatability được thực hiện trên cùng một môi trường, chưa chứng minh khả năng tái lập trên nhiều nền tảng.
 - Các thống kê bài báo được đối chiếu từ dữ liệu tổng hợp đã công bố, không tái lập toàn bộ khảo sát từ dữ liệu người tham gia.
 
-## 12. Tài liệu bổ sung
+12. Tài liệu bổ sung
 
 - docs/dataset_information.md
 - docs/risk_assessment_methodology.md
@@ -161,7 +155,7 @@ Tổng điểm rủi ro:
 - docs/paper_chi_square_validation.md
 - docs/paper_vs_project_comparison.md
 
-## 13. Kết luận
+13. Kết luận
 
 Dự án xây dựng quy trình có thể truy vết từ luồng dữ liệu, đe dọa quyền riêng tư đến kiểm soát được đề xuất và điểm rủi ro. Mô hình Evidence-Gated được sử dụng để phân biệt kết quả cải thiện theo giả định với mức giảm có bằng chứng xác minh.
 

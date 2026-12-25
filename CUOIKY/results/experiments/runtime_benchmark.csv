@@ -1,4 +1,0 @@
-﻿"Script","DurationSeconds","ExitCode","Status","PythonVersion"
-"38_reproduce_paper_statistics.py","0.054","0","PASS","Python 3.12.7"
-"41_reproduce_chi_square.py","0.924","0","PASS","Python 3.12.7"
-"55_validate_full_traceability.py","0.055","0","PASS","Python 3.12.7"

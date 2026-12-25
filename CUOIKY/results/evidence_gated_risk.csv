@@ -1,0 +1,26 @@
+﻿threat_id,scenario,baseline_risk,hypothetical_residual_risk,evidence_gated_risk,verified_risk_reduction,implementation_status,evidence_status,assessment_note
+T001,Video Meeting,9,6,9,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T002,Video Meeting,12,8,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T003,Video Meeting,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T004,Video Meeting,9,6,9,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T005,BYOD,9,6,9,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T006,BYOD,15,10,15,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T007,BYOD,16,12,16,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T008,BYOD,12,8,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T009,Cloud Storage,12,8,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T010,Cloud Storage,16,12,16,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T011,Cloud Storage,9,6,9,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T012,Cloud Storage,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T013,Video Meeting,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T014,Video Meeting,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T015,Video Meeting,15,10,15,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T016,Video Meeting,8,6,8,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T017,BYOD,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T018,BYOD,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T019,BYOD,16,12,16,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T020,BYOD,16,12,16,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T021,BYOD,12,8,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T022,Cloud Storage,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T023,Cloud Storage,16,12,16,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T024,Cloud Storage,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.
+T025,Cloud Storage,12,9,12,0,Not Verified,Not Verified,No verified implementation or effectiveness evidence. No risk reduction credited.

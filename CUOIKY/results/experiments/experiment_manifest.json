@@ -1,0 +1,20 @@
+{
+  "source_file": "results\\privacy_risk_comparison.csv",
+  "source_sha256": "8dab2707871538753527e9facefd719f16372b4ddae4d005fbfc7dae1acdb335",
+  "method": "Deterministic sensitivity analysis",
+  "implementation_verified": false,
+  "experiments": [
+    {
+      "file": "run_01_conservative.csv",
+      "sha256": "a7ab20f45dc8e4b418a227475ed43e3d6a92a98ffa4ea7158e7e7bcfc4645e37"
+    },
+    {
+      "file": "run_02_moderate.csv",
+      "sha256": "9161476859838cc8afb56f03d645176b4dcbd748063d3e02efe860104e8d1e95"
+    },
+    {
+      "file": "run_03_optimistic.csv",
+      "sha256": "0ed6570b3cc328b18bd7063cbf35250e60396694b5475077ec324ab46b01e561"
+    }
+  ]
+}

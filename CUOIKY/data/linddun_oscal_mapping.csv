@@ -1,0 +1,82 @@
+﻿threat_id,scenario,flow_id,linddun_category,control_id,control_title,in_privacy_baseline,mapping_status,mapping_rationale,implementation_status
+T001,Video Meeting,F01,Identifying,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T001,Video Meeting,F01,Identifying,ia-2,,No,Not In Extracted Baseline,,Not Verified
+T001,Video Meeting,F01,Identifying,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T002,Video Meeting,F02,Disclosure,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T002,Video Meeting,F02,Disclosure,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T002,Video Meeting,F02,Disclosure,sc-8,,No,Not In Extracted Baseline,,Not Verified
+T002,Video Meeting,F02,Disclosure,sc-28,,No,Not In Extracted Baseline,,Not Verified
+T003,Video Meeting,F03,Unawareness,pt-5,Privacy Notice,Yes,Needs Review,,Not Verified
+T003,Video Meeting,F03,Unawareness,pt-6,System of Records Notice,Yes,Needs Review,,Not Verified
+T003,Video Meeting,F03,Unawareness,tr-1,,No,Not In Extracted Baseline,,Not Verified
+T004,Video Meeting,F04,Linking,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T004,Video Meeting,F04,Linking,au-3,,No,Not In Extracted Baseline,,Not Verified
+T004,Video Meeting,F04,Linking,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T005,BYOD,F05,Identifying,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T005,BYOD,F05,Identifying,ia-2,,No,Not In Extracted Baseline,,Not Verified
+T005,BYOD,F05,Identifying,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T006,BYOD,F06,Disclosure,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T006,BYOD,F06,Disclosure,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T006,BYOD,F06,Disclosure,sc-8,,No,Not In Extracted Baseline,,Not Verified
+T006,BYOD,F06,Disclosure,sc-28,,No,Not In Extracted Baseline,,Not Verified
+T007,BYOD,F07,Detecting,au-12,,No,Not In Extracted Baseline,,Not Verified
+T007,BYOD,F07,Detecting,ac-6,,No,Not In Extracted Baseline,,Not Verified
+T007,BYOD,F07,Detecting,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T008,BYOD,F08,Disclosure,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T008,BYOD,F08,Disclosure,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T008,BYOD,F08,Disclosure,sc-8,,No,Not In Extracted Baseline,,Not Verified
+T008,BYOD,F08,Disclosure,sc-28,,No,Not In Extracted Baseline,,Not Verified
+T009,Cloud Storage,F09,Disclosure,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T009,Cloud Storage,F09,Disclosure,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T009,Cloud Storage,F09,Disclosure,sc-8,,No,Not In Extracted Baseline,,Not Verified
+T009,Cloud Storage,F09,Disclosure,sc-28,,No,Not In Extracted Baseline,,Not Verified
+T010,Cloud Storage,F10,Non-compliance,pt-2,Authority to Process Personally Identifiable Information,Yes,Needs Review,,Not Verified
+T010,Cloud Storage,F10,Non-compliance,pt-3,Personally Identifiable Information Processing Purposes,Yes,Needs Review,,Not Verified
+T010,Cloud Storage,F10,Non-compliance,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T011,Cloud Storage,F11,Linking,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T011,Cloud Storage,F11,Linking,au-3,,No,Not In Extracted Baseline,,Not Verified
+T011,Cloud Storage,F11,Linking,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T012,Cloud Storage,F12,Non-repudiation,au-2,Event Logging,Yes,Needs Review,,Not Verified
+T012,Cloud Storage,F12,Non-repudiation,au-6,,No,Not In Extracted Baseline,,Not Verified
+T012,Cloud Storage,F12,Non-repudiation,au-11,Audit Record Retention,Yes,Needs Review,,Not Verified
+T013,Video Meeting,F01,Linking,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T013,Video Meeting,F01,Linking,au-3,,No,Not In Extracted Baseline,,Not Verified
+T013,Video Meeting,F01,Linking,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T014,Video Meeting,F02,Identifying,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T014,Video Meeting,F02,Identifying,ia-2,,No,Not In Extracted Baseline,,Not Verified
+T014,Video Meeting,F02,Identifying,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T015,Video Meeting,F03,Disclosure,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T015,Video Meeting,F03,Disclosure,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T015,Video Meeting,F03,Disclosure,sc-8,,No,Not In Extracted Baseline,,Not Verified
+T015,Video Meeting,F03,Disclosure,sc-28,,No,Not In Extracted Baseline,,Not Verified
+T016,Video Meeting,F04,Detecting,au-12,,No,Not In Extracted Baseline,,Not Verified
+T016,Video Meeting,F04,Detecting,ac-6,,No,Not In Extracted Baseline,,Not Verified
+T016,Video Meeting,F04,Detecting,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T017,BYOD,F05,Linking,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T017,BYOD,F05,Linking,au-3,,No,Not In Extracted Baseline,,Not Verified
+T017,BYOD,F05,Linking,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T018,BYOD,F06,Unawareness,pt-5,Privacy Notice,Yes,Needs Review,,Not Verified
+T018,BYOD,F06,Unawareness,pt-6,System of Records Notice,Yes,Needs Review,,Not Verified
+T018,BYOD,F06,Unawareness,tr-1,,No,Not In Extracted Baseline,,Not Verified
+T019,BYOD,F07,Linking,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T019,BYOD,F07,Linking,au-3,,No,Not In Extracted Baseline,,Not Verified
+T019,BYOD,F07,Linking,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T020,BYOD,F07,Unawareness,pt-5,Privacy Notice,Yes,Needs Review,,Not Verified
+T020,BYOD,F07,Unawareness,pt-6,System of Records Notice,Yes,Needs Review,,Not Verified
+T020,BYOD,F07,Unawareness,tr-1,,No,Not In Extracted Baseline,,Not Verified
+T021,BYOD,F08,Non-compliance,pt-2,Authority to Process Personally Identifiable Information,Yes,Needs Review,,Not Verified
+T021,BYOD,F08,Non-compliance,pt-3,Personally Identifiable Information Processing Purposes,Yes,Needs Review,,Not Verified
+T021,BYOD,F08,Non-compliance,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T022,Cloud Storage,F09,Identifying,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T022,Cloud Storage,F09,Identifying,ia-2,,No,Not In Extracted Baseline,,Not Verified
+T022,Cloud Storage,F09,Identifying,si-12,Information Management and Retention,Yes,Needs Review,,Not Verified
+T023,Cloud Storage,F10,Disclosure,ac-3,,No,Not In Extracted Baseline,,Not Verified
+T023,Cloud Storage,F10,Disclosure,ac-4,,No,Not In Extracted Baseline,,Not Verified
+T023,Cloud Storage,F10,Disclosure,sc-8,,No,Not In Extracted Baseline,,Not Verified
+T023,Cloud Storage,F10,Disclosure,sc-28,,No,Not In Extracted Baseline,,Not Verified
+T024,Cloud Storage,F11,Non-repudiation,au-2,Event Logging,Yes,Needs Review,,Not Verified
+T024,Cloud Storage,F11,Non-repudiation,au-6,,No,Not In Extracted Baseline,,Not Verified
+T024,Cloud Storage,F11,Non-repudiation,au-11,Audit Record Retention,Yes,Needs Review,,Not Verified
+T025,Cloud Storage,F12,Unawareness,pt-5,Privacy Notice,Yes,Needs Review,,Not Verified
+T025,Cloud Storage,F12,Unawareness,pt-6,System of Records Notice,Yes,Needs Review,,Not Verified
+T025,Cloud Storage,F12,Unawareness,tr-1,,No,Not In Extracted Baseline,,Not Verified

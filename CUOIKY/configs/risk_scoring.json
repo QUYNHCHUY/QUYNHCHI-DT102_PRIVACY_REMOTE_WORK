@@ -1,0 +1,35 @@
+
+{
+  "project": "DT102_PRIVACY_REMOTE_WORK",
+  "environment": "Common simulated remote-work environment",
+  "assessment_method": "Scenario-based privacy risk assessment",
+  "risk_formula": "likelihood * impact",
+  "likelihood_scale": {
+    "1": "Very unlikely",
+    "2": "Unlikely",
+    "3": "Possible",
+    "4": "Likely",
+    "5": "Very likely"
+  },
+  "impact_scale": {
+    "1": "Negligible",
+    "2": "Minor",
+    "3": "Moderate",
+    "4": "Major",
+    "5": "Severe"
+  },
+  "risk_levels": {
+    "Low": [1, 4],
+    "Medium": [5, 9],
+    "High": [10, 16],
+    "Very High": [17, 25]
+  },
+  "assessment_rules": {
+    "baseline": "Assess the initial simulated environment before additional improvements.",
+    "improved": "Assess residual risk under explicitly stated proposed controls.",
+    "evidence_requirement": "Document rationale for likelihood, impact, and control assumptions.",
+    "unverified_controls": "Do not count unverified controls as implemented or effective.",
+    "impact_reduction": "Only reduce impact when a proposed control credibly limits the consequences of an incident.",
+    "simulation_disclaimer": "Scores are scenario-based estimates, not measured incident probabilities."
+  }
+}

@@ -1,0 +1,26 @@
+﻿run_name,threat_id,scenario,baseline_likelihood,baseline_impact,baseline_risk,proposed_control_ids,assumed_likelihood_reduction,improved_likelihood,improved_impact,residual_risk,assessment_type,implementation_status
+run_01_conservative,T001,Video Meeting,3,3,9,ac-3; ia-2; si-12,0,3,3,9,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T002,Video Meeting,3,4,12,ac-3; ac-4; sc-28; sc-8,0,3,4,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T003,Video Meeting,4,3,12,pt-5; pt-6,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T004,Video Meeting,3,3,9,ac-4; au-3; si-12,0,3,3,9,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T005,BYOD,3,3,9,ac-3; ia-2; si-12,0,3,3,9,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T006,BYOD,3,5,15,ac-3; ac-4; sc-28; sc-8,0,3,5,15,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T007,BYOD,4,4,16,ac-6; au-12; si-12,0,4,4,16,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T008,BYOD,3,4,12,ac-3; ac-4; sc-28; sc-8,0,3,4,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T009,Cloud Storage,3,4,12,ac-3; ac-4; sc-28; sc-8,0,3,4,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T010,Cloud Storage,4,4,16,pt-2; pt-3; si-12,0,4,4,16,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T011,Cloud Storage,3,3,9,ac-4; au-3; si-12,0,3,3,9,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T012,Cloud Storage,4,3,12,au-11; au-2; au-6,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T013,Video Meeting,4,3,12,ac-4; au-3; si-12,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T014,Video Meeting,4,3,12,ac-3; ia-2; si-12,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T015,Video Meeting,3,5,15,ac-3; ac-4; sc-28; sc-8,0,3,5,15,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T016,Video Meeting,4,2,8,ac-6; au-12; si-12,0,4,2,8,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T017,BYOD,4,3,12,ac-4; au-3; si-12,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T018,BYOD,4,3,12,pt-5; pt-6,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T019,BYOD,4,4,16,ac-4; au-3; si-12,0,4,4,16,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T020,BYOD,4,4,16,pt-5; pt-6,0,4,4,16,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T021,BYOD,3,4,12,pt-2; pt-3; si-12,0,3,4,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T022,Cloud Storage,4,3,12,ac-3; ia-2; si-12,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T023,Cloud Storage,4,4,16,ac-3; ac-4; sc-28; sc-8,0,4,4,16,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T024,Cloud Storage,4,3,12,au-11; au-2; au-6,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified
+run_01_conservative,T025,Cloud Storage,4,3,12,pt-5; pt-6,0,4,3,12,Hypothetical Sensitivity Analysis,Not Verified

@@ -1,0 +1,23 @@
+﻿metric,value
+source_file,data/linddun_oscal_mapping_final.csv
+total_mappings,79
+unique_threats,25
+unique_controls,16
+eligible_mapping_pairs,57
+threats_with_eligible_mappings,25
+missing_threat_id,0
+missing_control_id,0
+missing_flow_id,0
+missing_review_note,0
+duplicate_pairs,0
+catalog_Full Catalog Only,48
+catalog_Privacy Baseline,31
+review_Assessed,57
+review_Needs Review,17
+review_Not Suitable,5
+mitigation_Conditional Supporting Control,1
+mitigation_Direct Mitigation,18
+mitigation_Not Suitable,6
+mitigation_Potential Privacy Trade-off,15
+mitigation_Supporting Control,39
+implementation_Not Verified,79

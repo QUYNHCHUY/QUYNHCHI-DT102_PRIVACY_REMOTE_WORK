@@ -1,0 +1,15 @@
+id,scenario_code,category,description_vi,very_uncomfortable,somewhat_uncomfortable,comfortable,never_experienced
+1,voice_you,Audio,Giong noi cua ban bi micro thu ngoai y muon,17,44,39,114
+2,voice_adult,Audio,Giong noi cua nguoi lon khac trong nha bi thu ngoai y muon,12,35,50,117
+3,voice_child,Audio,Giong noi cua tre em trong nha bi thu ngoai y muon,5,20,33,156
+4,sound_object,Audio,Am thanh do vat trong nha bi thu ngoai y muon,10,45,85,74
+5,sound_pet,Audio,Am thanh thu cung trong nha bi thu ngoai y muon,9,42,71,92
+6,video_you,Video,Hinh anh cua ban bi camera ghi ngoai y muon,8,23,23,160
+7,video_adult,Video,Hinh anh nguoi lon khac trong nha bi ghi ngoai y muon,5,15,33,161
+8,video_child,Video,Hinh anh tre em trong nha bi ghi ngoai y muon,6,8,25,175
+9,video_object,Video,Hinh anh do vat trong nha bi ghi ngoai y muon,1,21,92,100
+10,video_pet,Video,Hinh anh thu cung trong nha bi ghi ngoai y muon,0,11,69,134
+11,computer_data,Data,Du lieu ca nhan bi hien thi khi chia se man hinh,6,25,46,137
+12,browsing_data,Data,Du lieu duyet web ca nhan bi hien thi khi chia se man hinh,4,30,35,145
+13,cant_stop_camera,Autonomy,Khong duoc tat camera khi can lam viec rieng khan cap,9,33,15,157
+14,cant_stop_mic,Autonomy,Khong duoc tat micro khi can trao doi rieng khan cap,11,26,19,158

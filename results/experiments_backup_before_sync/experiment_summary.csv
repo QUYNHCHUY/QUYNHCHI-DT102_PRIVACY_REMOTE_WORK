@@ -1,0 +1,4 @@
+﻿run_name,assumed_likelihood_reduction,threat_count,baseline_total,residual_total,reduction_percent
+run_01_conservative,0,25,310,310,0.0
+run_02_moderate,1,25,310,223,28.06
+run_03_optimistic,2,25,310,136,56.13
